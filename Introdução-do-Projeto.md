@@ -2,19 +2,20 @@
 
 ## Tema
 
-Portfólio
+Site/Portfólio
 
 ## Contextualização
 
-[Explique brevemente o contexto do problema.]
+Portfólio próprio para que a empresa possa utiliza-lo tanto no seu cotidiano, quanto na sua apresentação perante eventos em outras cidades.
 
 ## Problema
 
-[Descreva o problema que o sistema pretende solucionar.]
+
 
 ## Objetivo
 
-[Descreva o objetivo principal do sistema.]
+O objetivo do sistema é criar um site ou portfólio próprio para que a empresa possa utiliza-lo tanto no seu cotidiano, quanto na sua apresentação perante eventos em outras cidades.
+Buscando assim solucionar permitir e otimizar o tempo e qualidade do site desenvolvido pela equipe
 
 ## Integrantes
 
