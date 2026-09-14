@@ -44,5 +44,7 @@ QA2: Os resultados são validados/testados na prática?
 QA3: O artigo é relevante para o contexto de desenvolvimento web/portfólio?
 QA4: O artigo tem citações relevantes ou está publicado em veículo reconhecido?
 
+# Artigos #
+
 # Resumo dos artigos lidos
 
