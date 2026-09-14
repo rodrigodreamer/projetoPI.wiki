@@ -24,6 +24,8 @@ AND ("web development" OR "website development" OR implementation)
 AND (HTML AND CSS AND JavaScript)
 AND (database OR "web database")
 
+- No Google Academico foi retornado 279 artigos de 2020 a 2026
+
 # Critérios de Inclusão aplicados e qtd de artigos
 CI1: Artigo trata de desenvolvimento/otimização de sistemas web
 CI2: Publicado nos últimos 5-10 anos
