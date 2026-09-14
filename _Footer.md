@@ -19,15 +19,7 @@ O suporte a decisões de processo e organização da equipe de desenvolvimento.
 Desenvolvimento web, desenvolvimento de sites, criação de sites, web development, website development,corporate website, portfolio website, 
 
 # String de Busca com a qtd retornada e cada base
-("web development" OR "website development") 
-AND 
-("corporate website" OR "portfolio website" OR "institutional website") 
-AND 
-("best practices" OR methodology OR "development process") 
-AND 
-(quality OR performance OR optimization)
-AND
-("best practices OR HTML")
+("web development" OR "website development") AND ("portfolio website" OR "institutional website") AND (methodology OR "development process") AND (quality OR performance OR optimization)
 
 # Critérios de Inclusão aplicados e qtd de artigos
 CI1: Artigo trata de desenvolvimento/otimização de sistemas web
