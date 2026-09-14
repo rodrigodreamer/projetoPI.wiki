@@ -2,6 +2,7 @@
 
 
 # Lista de Termos e Sinônimos
+Desenvolvimento web, desenvolvimento de sites, criação de sites, web development, website development,corporate website, portfolio website, 
 
 # String de Busca com a qtd retornada e cada base
 
