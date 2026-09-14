@@ -27,7 +27,7 @@ AND
 AND 
 (quality OR performance OR optimization)
 AND
-(intitle "best practices")
+("best practices OR HTML")
 
 # Critérios de Inclusão aplicados e qtd de artigos
 CI1: Artigo trata de desenvolvimento/otimização de sistemas web
