@@ -26,6 +26,8 @@ AND
 ("best practices" OR methodology OR "development process") 
 AND 
 (quality OR performance OR optimization)
+AND
+(intitle:"web development" AND "best practices")
 
 # Critérios de Inclusão aplicados e qtd de artigos
 CI1: Artigo trata de desenvolvimento/otimização de sistemas web
