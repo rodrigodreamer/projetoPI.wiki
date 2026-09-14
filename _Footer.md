@@ -24,9 +24,6 @@ AND ("web development" OR "website development" OR implementation)
 AND (HTML AND CSS AND JavaScript)
 AND (database OR "web database")
 
-# Base de Dados #
-
-- No Google Academico foi retornado 279 artigos de 2020 a 2026
 
 # Critérios de Inclusão aplicados e qtd de artigos
 CI1: Artigo trata de desenvolvimento/otimização de sistemas web
@@ -35,7 +32,6 @@ CI3: Disponível em texto completo
 CI4: Escrito em português ou inglês
 CI5: Aborda metodologia, tecnologia ou boas práticas aplicáveis ao contexto web
 
-
 # Critérios de Exclusão aplicados e qtd de artigos
 CE1: Artigo duplicado entre bases
 CE2: Não relacionado ao tema (falso positivo da busca)
@@ -43,6 +39,9 @@ CE3: Apenas resumo/abstract disponível
 CE4: Artigo de opinião, sem rigor metodológico (não é estudo científico)
 CE5: Foco em tecnologia obsoleta/fora de escopo
 
+# Base de Dados #
+
+- No Google Academico foi retornado 279 artigos de 2020 a 2026
 
 # Questões de Qualidade e Ranking de artigos (mínimo 10) - Link dos artigos escolhidos
 QA1: O estudo descreve claramente a metodologia usada?
