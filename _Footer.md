@@ -41,8 +41,8 @@ CE5: Foco em tecnologia obsoleta/fora de escopo
 
 # Base de Dados #
 
-- *Google Academico* foi retornado 279 artigos de 2020 a 2026
-- *IEEE Xplore*
+- Google Academico: foi retornado 279 artigos de 2020 a 2026
+- IEEE Xplore:
 
 # Questões de Qualidade e Ranking de artigos (mínimo 10) - Link dos artigos escolhidos
 QA1: O estudo descreve claramente a metodologia usada?
