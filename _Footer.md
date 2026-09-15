@@ -53,7 +53,7 @@ QA4: O artigo tem citações relevantes ou está publicado em veículo reconheci
 ## Davi
 
 Relationship Development Process in eCommerce Websites:
-[10.1109/ACIT53391.2021.9677208](https://doi.org/10.1109/ACIT53391.2021.9677208)
+[10.1109/ACIT53391.2021.9677208](https://doi.org/10.1109/ACIT53391.2021.9677208) / 
 Development of a Web-Based Student Curriculum Guide and Portfolio:
 [10.1109/ICTKE58576.2023.10401500](https://doi.org/10.1109/ICTKE58576.2023.10401500)
 
