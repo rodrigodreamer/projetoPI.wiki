@@ -59,6 +59,9 @@ Relationship Development Process in eCommerce Websites:
 Development of a Web-Based Student Curriculum Guide and Portfolio:
 [10.1109/ICTKE58576.2023.10401500](https://doi.org/10.1109/ICTKE58576.2023.10401500)
 
+## Thiago
+
+
 
 # Resumo dos artigos lidos
 
