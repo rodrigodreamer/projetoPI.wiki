@@ -4,9 +4,14 @@ Planejamento da Distribuição de Tempo por Etapa:
 
 Etapa 1: Levantamento de Requisitos e Design (1 a 2 semanas)
 
+O objetivo do sistema é criar um site portfólio proprío para que a empresa possa utiliza-lo tanto no seu cotidiano, quanto na sua apresentação perante eventos em outras cidades. Buscando assim solucionar permitir e otimizar o tempo e qualidade do site desenvolvido pela equipe.
+
+
 Alinhamento final de expectativas com a cliente.
 
 Criação do protótipo (wireframes/mockups) da área pública e administrativa.
+
+https://www.figma.com/design/DiBtYj9mYW30gJLoSAwqO0/Untitled?node-id=0-1&t=mVDQn0jG23vgO959-1
 
 Etapa 2: Desenvolvimento da Estrutura e Front-end (2 a 3 semanas)
 
